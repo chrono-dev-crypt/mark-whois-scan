@@ -1,0 +1,6 @@
+bin/
+*.test
+Thumbs.db
+out/
+__pycache__/
+*.swo
