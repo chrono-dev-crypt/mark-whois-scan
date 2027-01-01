@@ -1,0 +1,1 @@
+Globs a directory of Vim mark files containing domain lists, parses WHOIS expiry markers up to a line cap, and prints expiring versus valid summary counts.
